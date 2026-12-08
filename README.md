@@ -28,7 +28,7 @@ a partir de mi experiencia real gestionando una tienda.
 | 📅 | **Caducidades** | Menos pérdida de stock por productos caducados | [▶️](https://roabuigues82-eng.github.io/cadu/) |
 | 📦 | **Cotejo de albaranes** | Recepción de mercancía rápida y sin errores | [▶️](https://roabuigues82-eng.github.io/control-albaranes/) |
 | 🗓️ | **Agenda de tienda** | Tareas, promociones y reducciones en un solo sitio | [▶️](https://roabuigues82-eng.github.io/Mi-agenda-laboral/) |
-| 📐 | **Plano de tienda** | Reparto de familias por metros de pared | [▶️](https://roabuigues82-eng.github.io/plano/) |
+| 📐 | **Plano de tienda** | Reparto de familias por metros de pared | — |
 | 🏖️ | **Vacaciones del equipo** | Vacaciones sin solapes y de forma anónima | — |
 | 🧾 | **DailySnap** | Cierre de caja sin papeleo y Excel para la gestoría | [▶️](https://roabuigues82-eng.github.io/Registro-mensual/) |
 | 💼 | **Web freelance** | Mis servicios de análisis de datos | [▶️](https://rominabuigues.es) |
@@ -69,7 +69,7 @@ App móvil para comprobar la mercancía recibida contra el albarán, sin cuenta 
 
 Agenda de trabajo para tareas, citas, promociones y reducciones, con comparación con el año anterior, alertas, exportación a calendario e impresión.
 
-### 📐 Plano de tienda · [`plano`](https://github.com/roabuigues82-eng/plano)
+### 📐 Plano de tienda · `privado`
 ![HTML](https://img.shields.io/badge/HTML_+_CSS_+_JS-E34F26?style=flat-square&logo=html5&logoColor=white)
 
 Plano interactivo de la tienda para repartir las familias de producto por metros de pared: se toca y se arrastra, con modo claro y oscuro.
