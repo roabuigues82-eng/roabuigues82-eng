@@ -13,7 +13,7 @@ a partir de mi experiencia real gestionando una tienda.
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![APIs](https://img.shields.io/badge/APIs-0F6659?style=for-the-badge&logo=fastapi&logoColor=white)
 
-[![Portfolio](https://img.shields.io/badge/🧾_Ver_portfolio-1F2421?style=for-the-badge)](https://roabuigues82-eng.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/🧾_Ver_portfolio-1F2421?style=for-the-badge)](https://rominabuigues.es/portfolio/)
 [![Web](https://img.shields.io/badge/🌐_rominabuigues.es-0F6659?style=for-the-badge)](https://rominabuigues.es)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/romina-buigues-82b726122)
 
@@ -136,7 +136,7 @@ A partir de enero de 2027 empiezo a formarme en **Agentic Analytics**: agentes d
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/romina-buigues-82b726122)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/roabuigues82-eng)
 
-<sub>Este portfolio está hecho a mano con HTML y CSS, con estética de ticket de caja, y se publica en GitHub Pages.</sub>
+<sub>Este portfolio está hecho a mano con HTML y CSS, con estética de ticket de caja, y se publica en rominabuigues.es.</sub>
 
 *Gracias por su visita — vuelva pronto.* 🧾
 
